@@ -1,0 +1,7 @@
+hu\kolcsonzo\database\DatabaseHandler.class
+hu\kolcsonzo\RentalApp.class
+hu\kolcsonzo\Launcher.class
+hu\kolcsonzo\model\Person.class
+hu\kolcsonzo\model\Item.class
+hu\kolcsonzo\model\Rental.class
+hu\kolcsonzo\Main.class
